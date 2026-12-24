@@ -1,0 +1,23 @@
+services:
+  api:
+    build: .
+    image: fraudshield
+    ports: ["8000:8000"]
+    volumes: ["journal:/app/journal"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/sante')"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  interface:
+    image: fraudshield
+    command: streamlit run src/fraudshield/interface.py --server.address=0.0.0.0 --server.headless=true
+    environment:
+      FRAUDSHIELD_API: http://api:8000
+    ports: ["8501:8501"]
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  journal:

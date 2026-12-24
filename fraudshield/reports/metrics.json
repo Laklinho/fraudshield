@@ -1,0 +1,72 @@
+{
+  "donnees": {
+    "lignes_brutes": 284807,
+    "lignes_nettoyees": 275663,
+    "valeurs_manquantes": 0,
+    "fraudes": 473,
+    "taux_fraude": 0.0017158632097887638,
+    "montant_median": {
+      "legitime": 23.75,
+      "fraude": 9.82
+    }
+  },
+  "validation_croisee": {
+    "Référence (hasard)": {
+      "auc_pr": 0.001708654259327637,
+      "auc_roc": 0.49840997302296763,
+      "precision": 0.0017140525098626037,
+      "rappel": 1.0,
+      "f1": 0.0034222391221685046,
+      "vrais_positifs": 378,
+      "faux_positifs": 220152,
+      "faux_negatifs": 0,
+      "vrais_negatifs": 0
+    },
+    "Régression logistique": {
+      "auc_pr": 0.7158319405853653,
+      "auc_roc": 0.9702719823590857,
+      "precision": 0.8533724340175953,
+      "rappel": 0.7698412698412699,
+      "f1": 0.8094575799721836,
+      "vrais_positifs": 291,
+      "faux_positifs": 50,
+      "faux_negatifs": 87,
+      "vrais_negatifs": 220102
+    },
+    "Forêt aléatoire": {
+      "auc_pr": 0.8402010235836048,
+      "auc_roc": 0.9576211450155361,
+      "precision": 0.9316770186335404,
+      "rappel": 0.7936507936507936,
+      "f1": 0.8571428571428571,
+      "vrais_positifs": 300,
+      "faux_positifs": 22,
+      "faux_negatifs": 78,
+      "vrais_negatifs": 220130
+    },
+    "Gradient boosting": {
+      "auc_pr": 0.8389254954202432,
+      "auc_roc": 0.9799784915318728,
+      "precision": 0.945859872611465,
+      "rappel": 0.7857142857142857,
+      "f1": 0.8583815028901735,
+      "vrais_positifs": 297,
+      "faux_positifs": 17,
+      "faux_negatifs": 81,
+      "vrais_negatifs": 220135
+    }
+  },
+  "modele_retenu": "Forêt aléatoire",
+  "seuil": 0.38988441527171375,
+  "test": {
+    "auc_pr": 0.8144601929014431,
+    "auc_roc": 0.9547066046234085,
+    "precision": 0.8795180722891566,
+    "rappel": 0.7684210526315789,
+    "f1": 0.8202247191011236,
+    "vrais_positifs": 73,
+    "faux_positifs": 10,
+    "faux_negatifs": 22,
+    "vrais_negatifs": 55028
+  }
+}

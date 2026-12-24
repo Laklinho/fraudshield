@@ -1,0 +1,7 @@
+data/*.csv
+__pycache__/
+.pytest_cache/
+.venv/
+tp/sortie/
+.ipynb_checkpoints/
+journal/

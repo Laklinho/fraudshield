@@ -1,0 +1,20 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1F6F78"
+backgroundColor = "#F5F8F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2430"
+borderColor = "#DCE5E4"
+baseRadius = "medium"
+
+[theme.sidebar]
+backgroundColor = "#12343B"
+secondaryBackgroundColor = "#1D474F"
+textColor = "#EEF4F3"
+borderColor = "#1D474F"
